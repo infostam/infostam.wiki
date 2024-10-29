@@ -1,5 +1,3 @@
-# <center>Python Circular Import Error Solved</center>
-
 ### Python circular import is an error that occurs when two or more modules mutually depending on each other try to import before fully loading. Here’s how to solve it.
 
 <br>
