@@ -1,1 +1,1 @@
-[Website](https://www.infostam.com) [LinkedIn](https://www.linkedin.com/company/infostam)
+[infostam Website](https://www.infostam.com)&nbsp;&nbsp;&nbsp;&nbsp;[infostam on LinkedIn](https://www.linkedin.com/company/infostam)
