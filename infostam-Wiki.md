@@ -1,4 +1,4 @@
-### Welcome to the infostam wiki!
+### Welcome to the infostam Wiki!
 
 <br>
 
