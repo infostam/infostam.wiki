@@ -1,4 +1,4 @@
-Keep up with our socials:
+Keep up with our socials
 &nbsp;&nbsp;&nbsp;&nbsp;
 [<img src="https://ssl.gstatic.com/atari/images/sociallinks/linkedin_white_36dp.png" width="32"/>](https://www.linkedin.com/company/infostam)
 &nbsp;&nbsp;&nbsp;&nbsp;
