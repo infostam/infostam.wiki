@@ -5,7 +5,7 @@ While 5G Non-Standalone (NSA) networks have been deployed initially, 5G Standalo
 <br>
 <p align="center">
 <img src="https://devopedia.org/images/article/301/2019.1609348168.png" width="640"/><br>
-<sup><a href="https://devopedia.org/5g-deployment-options">devopedia</a></sup>
+<sup>Source: <a href="https://devopedia.org/5g-deployment-options">devopedia</a></sup>
 </p>
 <br>
 
